@@ -1,0 +1,10 @@
+input1 =int(input("Enter a number: "))
+input2 = int(input("Enter another number: "))
+sum = input1 + input2
+substract = input1 - input2
+divide = input1/input2
+multiply = input1 * input2
+print("Addition = ", sum)
+print("substract =",substract)
+print("divide =",divide)
+print("multiply =",multiply)

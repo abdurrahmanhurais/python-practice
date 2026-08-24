@@ -1,0 +1,5 @@
+number = (36,54,25,85,95,84)
+largest = max(number)
+smallest = min(number)
+print("Largest Number:", largest)
+print("Smallest Number:", smallest)

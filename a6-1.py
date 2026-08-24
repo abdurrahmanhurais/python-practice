@@ -1,0 +1,10 @@
+for i in range(0,1):
+    print("ahmed",end=" ")
+    print()
+    print("sara",end=" ")
+    print()
+    print("rahul",end=" ")
+    print()
+    print("fathima",end=" ")
+    print()
+    print("zeeshan",end=" ")
